@@ -1,0 +1,29 @@
+.image-container {
+  overflow: hidden;
+  position: relative;
+}
+
+.image-wrapper {
+  display: flex;
+  flex-direction: row;
+  height: 100%;
+  transition: transform 1s ease-in-out;
+}
+.image-wrapper:hover {
+  display: flex;
+  flex-direction: row;
+  height: 100%;
+  transition: transform 12s ease-in-out;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.image-container:hover .image-wrapper {
+  transform: translateX(-300%);
+}
+

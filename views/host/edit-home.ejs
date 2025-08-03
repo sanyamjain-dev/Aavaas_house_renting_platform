@@ -1,0 +1,44 @@
+<%- include('../partials/head') %>
+  </head>
+
+  <body class="bg-[#CBCBCB]">
+    <%- include('../partials/header') %>
+      <main class="flex justify-center mb-4 text-center">
+        <form class="p-6" action="/host/<%= editing?" edit-home" : "add-home" %>" method="POST">
+          <h1 class="font-bold text-2xl m-4 ">
+            <%= editing ? "Edit" : "Register" %>
+              your home on Aavaas
+          </h1>
+          <input type="hidden" value="<%= editing ? home._id: ''%>" name="id" />
+          <input
+            class="bg-[#F2F2F2] px-4 py-3 outline-none text-black rounded-lg border-2 transition-colors duration-100 border-solid focus:border-[#174D38] border-[#d6d5d5] w-3/5 m-2 shadow-xl"
+            type="text" value="<%= editing ? home.houseName: ''%>" placeholder="Enter your house name"
+            name="houseName" />
+          <input
+            class="bg-[#F2F2F2] px-4 py-3 outline-none text-black rounded-lg border-2 transition-colors duration-100 border-solid focus:border-[#7d7878] border-[#d6d5d5] w-3/5 m-2 shadow-xl"
+            type="text" value="<%= editing ? home.price: ''%>" placeholder="Enter Price per night" name="price" />
+          <input
+            class="bg-[#F2F2F2] px-4 py-3 outline-none text-black rounded-lg border-2 transition-colors duration-100 border-solid focus:border-[#7d7878] border-[#d6d5d5] w-3/5 m-2 shadow-xl"
+            type="text" value="<%= editing ? home.location: ''%>" placeholder="Enter your house Location"
+            name="location" />
+          <input
+            class="bg-[#F2F2F2] px-4 py-3 outline-none text-black rounded-lg border-2 transition-colors duration-100 border-solid focus:border-[#7d7878] border-[#d6d5d5] w-3/5 m-2  shadow-xl"
+            type="text" value="<%= editing ? home.rating: ''%>" placeholder="Rating" name="rating" />
+          <input
+            class="bg-[#F2F2F2] px-4 py-3 outline-none text-black rounded-lg border-2 transition-colors duration-100 border-solid focus:border-[#7d7878] border-[#d6d5d5] w-3/5 m-2  shadow-xl"
+            type="text" value="<%= editing ? home.photoUrl: ''%>" placeholder="Enter photo URL" name="photoUrl" />
+          <textarea
+            class="bg-[#F2F2F2] px-4 py-3 outline-none text-black rounded-lg border-2 transition-colors duration-100 border-solid focus:border-[#7d7878] border-[#d6d5d5] w-3/5 m-2 shadow-xl"
+            name="description" placeholder="Describe Your Home..."><%= editing ? home.description: ''%></textarea>
+
+          <div class="submit">
+            <input
+              class="m-5 p-2 w-52   cursor-pointer text-xl rounded-xl bg-[#f7f2f2]  hover:text-white transition-colors duration-300 font-medium hover:bg-[#174D38] shadow-2xl"
+              type="submit" value="<%= editing ? " Update Your Home":"Add Home"%>"/>
+          </div>
+        </form>
+      </main>
+      <%- include('../partials/footer') %>
+  </body>
+
+  </html>

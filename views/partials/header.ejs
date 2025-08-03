@@ -1,0 +1,60 @@
+<header
+  class="flex flex-row justify-around text-black items-center text-[1rem] bg-[#F2F2F2] h-20"
+>
+  <div class="flex justify-evenly items-center">
+    <a class="" href="/"
+      ><img src="../../images/logo1.png" alt="" style="height: 6rem"
+    /></a>
+
+    <ul class="flex justify-evenly space-x-4 m-4 font-medium">
+      <li class="">
+        <a
+          class="<%= currentPage === 'Home'? 'bg-[#174D38] && text-white' :'hover:text-white' %> py-2 px-4 rounded transition duration-300 hover:bg-[#174D38]"
+          href="/home"
+          >Home</a
+        >
+      </li>
+
+      <li>
+        <a
+          class="<%= currentPage === 'bookings'? 'bg-[#174D38] && text-white' :'hover:text-white' %> py-2 px-4 rounded transition duration-300 hover:bg-[#174D38]"
+          href="/bookings"
+          >Bookings</a
+        >
+      </li>
+      <li class="">
+        <a
+          class="<%= currentPage === 'favourites'? 'bg-[#174D38] && text-white' :'hover:text-white' %> py-2 px-4 rounded transition duration-300 hover:bg-[#174D38]"
+          href="/favourites"
+          >Favourites</a
+        >
+      </li>
+      <li class="">
+        <a
+          class="<%= currentPage === 'host-home-list'? 'bg-[#174D38] && text-white' :'hover:text-white' %> py-2 px-4 rounded transition duration-300 hover:bg-[#174D38]"
+          href="/host/host-home-list"
+          >Host Home</a
+        >
+      </li>
+      <li>
+        <a
+          class="<%= currentPage === 'addHome'? 'bg-[#174D38] && text-white' :'hover:text-white' %> py-2 px-4 rounded transition duration-300 hover:bg-[#174D38]"
+          href="/host/add-home"
+          >Add Home</a
+        >
+      </li>
+    </ul>
+  </div>
+  <div class="search flex">
+    <input
+      type="text"
+      class="w-[20rem] bg-[#F2F2F2] p-2 px-3 outline-none text-black rounded-lg border-2 transition-colors duration-100 border-solid focus:border-[#7d7878]  m-2 shadow-md"
+      placeholder="Search destination"
+    />
+
+    <button class="ml-1 text-[1rem] bg-[#174D38] transition duration-300 text-white hover:bg-black rounded-md w-12 h-10 mt-2.5
+    " type="button">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </button>
+  </div>
+</header>

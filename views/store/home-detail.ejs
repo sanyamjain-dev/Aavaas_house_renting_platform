@@ -1,0 +1,54 @@
+<%- include('../partials/head') %>
+  </head>
+
+  <body class="bg-[#CBCBCB]">
+    <%- include('../partials/header') %>
+      <main class="container rounded-lg mt-4">
+        <h2 class="text-3xl text-black font-bold text-center mb-2 p-2">
+          Details of <%= home.houseName %>
+        </h2>
+        <div class="flex justify-center shadow-md h-[40rem] rounded-lg">
+          <div class="image-detail h-[35rem]  flex p-4 w-[80rem]  justify-items-center flex-wrap">
+            <div class="main-image h-4/5 w-1/2 p-2">
+              <img src="<%= home.photoUrl %>.jpg" alt="<%= home.houseName %>" class="h-full w-full border rounded-lg">
+            </div>
+            <div class="other-image h-3/4 flex flex-wrap  w-1/2 p-2">
+              <img src="<%= home.photoUrl %>.1.jpg" alt="<%= home.houseName %>" class="h-1/2 rounded-lg m-2">
+              <img src="<%= home.photoUrl %>.2.jpg" alt="<%= home.houseName %>" class="h-1/2 rounded-lg m-2">
+              <img src="<%= home.photoUrl %>.3.jpg" alt="<%= home.houseName %>" class="h-1/2 rounded-lg m-2">
+              <img src="<%= home.photoUrl %>.4.jpg" alt="<%= home.houseName %>" class="h-1/2 rounded-lg m-2">
+            </div>
+            <div class="content">
+              <h2 class="text-2xl text-black font-semibold ml-2">
+                <%= home.houseName %>, <%= home.location %>
+              </h2>
+              <h3 class="text-xl text-black ml-1.5 ">
+                1 queen Bed • Dedicated bathroom
+              </h3>
+              <div class="about ">
+                <h3 class="text-xl text-black ml-2 font-semibold ">
+                  About this place
+                </h3>
+
+                <h3 class="text-xl text-black ml-2 ">
+                  <%= home.description %>
+                </h3>
+              </div>
+              
+
+              <span class=" ml-2 text-lg">★ <%= home.rating %> / 5</span>
+
+
+              <button type="button" class="btn btn-outline-success m-4"> ₹ <%= home.price %> / night</button>
+
+
+            </div>
+          </div>
+
+        </div>
+
+      </main>
+      <%- include('../partials/footer') %>
+  </body>
+
+  </html>
